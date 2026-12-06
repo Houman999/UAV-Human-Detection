@@ -1,0 +1,14 @@
+# Dataset config for Ultralytics YOLO.
+# 1) Download the C2A dataset (see README) and unzip it.
+# 2) Change `path` below to the folder that contains train/ val/ test/.
+#    Example (Windows):  path: D:/datasets/C2A_Dataset/new_dataset3
+#    Example (Linux):    path: /home/me/datasets/C2A_Dataset/new_dataset3
+path: ./C2A_Dataset/new_dataset3
+
+train: train/images
+val: val/images
+test: test/images
+
+nc: 1
+names:
+  0: person

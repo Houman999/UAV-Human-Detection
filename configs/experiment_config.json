@@ -1,0 +1,11 @@
+{
+    "seed": 42,
+    "model": "YOLO26s",
+    "epochs": 30,
+    "image_size": 960,
+    "batch": 16,
+    "confidence_threshold": 0.25,
+    "iou_match_threshold": 0.5,
+    "sahi_slice": 640,
+    "sahi_overlap": 0.2
+}

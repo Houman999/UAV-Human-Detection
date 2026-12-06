@@ -1,0 +1,11 @@
+ultralytics>=8.4.0
+sahi>=0.14.0
+torch>=2.0
+torchvision
+torchmetrics
+opencv-python
+pandas
+matplotlib
+pyyaml
+pillow
+numpy

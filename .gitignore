@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Training outputs and predictions (large, re-creatable)
+runs/
+predictions/
+*.cache
+
+# Dataset (never upload it, it is big; link to it in the README instead)
+C2A_Dataset/
+datasets/
+
+# Downloaded base weights
+yolo26s.pt
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.vscode/
+.idea/
